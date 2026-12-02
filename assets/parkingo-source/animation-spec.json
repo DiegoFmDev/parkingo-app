@@ -1,0 +1,79 @@
+{
+  "viewBox": [
+    48,
+    88,
+    288,
+    215
+  ],
+  "aspectRatio": 1.3395348837209302,
+  "green": "#096936",
+  "paper": "#f7f8f2",
+  "mobileLogoWidth": 275,
+  "desktopLogoWidth": 340,
+  "totalDurationMs": 3600,
+  "layers": [
+    {
+      "asset": "cross.svg",
+      "delayMs": 0,
+      "durationMs": 1000,
+      "from": {
+        "opacity": 0,
+        "translateY": -18,
+        "scale": 0.8
+      },
+      "to": {
+        "opacity": 1,
+        "translateY": 0,
+        "scale": 1
+      },
+      "pivotInViewBox": [
+        145,
+        42
+      ],
+      "curve": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ]
+    },
+    {
+      "asset": "car.svg",
+      "delayMs": 280,
+      "durationMs": 1100,
+      "from": {
+        "opacity": 0,
+        "translateX": -55
+      },
+      "to": {
+        "opacity": 1,
+        "translateX": 0
+      },
+      "curve": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ]
+    },
+    {
+      "asset": "wordmark.svg",
+      "delayMs": 700,
+      "durationMs": 850,
+      "from": {
+        "opacity": 0,
+        "translateY": 12
+      },
+      "to": {
+        "opacity": 1,
+        "translateY": 0
+      },
+      "curve": [
+        0.25,
+        0.1,
+        0.25,
+        1
+      ]
+    }
+  ]
+}
